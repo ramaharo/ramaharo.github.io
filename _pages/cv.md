@@ -85,10 +85,18 @@ Forecasting Framework and associated modelling approaches to their respective na
 > This course, presented by the Institute for Capacity Development, explains how to diagnose macroeconomic imbalances and correct them through a coordinated set of adjustment policies. It covers the principal features of the four main macroeconomic sectors (real, fiscal, external, and monetary) and their interlinkages, highlighting both accounting and behavioral relationships and using data from a country case study.
 > -[International Monetary Fund](https://www.imf.org/en/capacity-development/training/icdtc/courses/fpp)
 
+* **Hilbert Bernays Summer School on Logic and Computation (Virtual Session)**, *Georg-August-Universität Göttingen and German Academic Exchange Service (DAAD)*, Online, October 12–16, 2020 <br>
+
+  The summer school covered advanced lectures and project sessions on Gödel's incompleteness theorems, Zermelo-Fraenkel set theory axioms, recursion and computational complexity, and connexive logic.
+  
 * **Application of the Fragility Prism in program development, design and implementation of national projects in fragile environments**,  African Development Bank, with support from the Swiss Agency for Development and Cooperation (SDC), Dakar, Senegal, December 15-19, 2019<br>
 
     The workshop trained Bank experts, country managers, and economists on using the quantitative Country Resilience and Fragility Assessment (CRFA) tool to evaluate national capacity, analyze multi-dimensional pressures, and integrate resilience outcomes into project design and country strategy papers.
-  
+
+* **École de Combinatoire et Algorithmique de Madagascar (ECAM) [School of Combinatorics and Algorithmics in Madagascar]**, University of Antananarivo, September 03-14, 2012
+> L’école de Combinatoire et Algorithmique de Madagascar est organisée par l’Université d’Antananarivo et a pour but de diffuser des connaissances en combinatoire, algorithmique et programmation aux étudiants Malgaches [The School of Combinatorics and Algorithmics in Madagascar is organized by the University of Antananarivo and aims to disseminate knowledge in combinatorics, algorithmics, and programming to Malagasy students]. -[ECAM](https://yunes.informatique.univ-paris-diderot.fr/raw/ECAM/ECAM/Accueil.html)
+
+
 Miscellaneous
 ====== 
 
