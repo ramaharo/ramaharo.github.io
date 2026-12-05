@@ -60,10 +60,18 @@ Publications
   
 Training
 ====== 
-* **Workshop on Extended Macroeconomic Forecasting Framework (EMFF)**,  *The Macroeconomic and Financial Management Institute of Eastern and Southern Africa (MEFMI)*, *The Southern African Development Community (SADC)*, Lilongwe, Malawi, October, 19-23, 2026
+* **National Capacity-Building Workshop on Statistical Data and Metadata eXchange (SDMX)**, *Common Market for Eastern and Southern Africa (COMESA) Secretariat and Institut National de la Statistique (INSTAT)*, Antananarivo, Madagascar, November 23-27, 2026<br>
+
+  The workshop trained national focal points on modernizing statistical data and metadata exchange under the SDMX-ODP 2.0 standard, modeling priority macroeconomic datasets, and establishing a national data harmonization roadmap.
+  
+* **Workshop on Extended Macroeconomic Forecasting Framework (EMFF)**,  *The Macroeconomic and Financial Management Institute of Eastern and Southern Africa (MEFMI)*, *The Southern African Development Community (SADC)*, Lilongwe, Malawi, October 19-23, 2026<br>
 
     The workshop trained SADC Member States experts in adapting and customising the Extended
 Forecasting Framework and associated modelling approaches to their respective national circumstances, while ensuring its sustainable and long-term institutional integration.
+
+* **Training Workshop on the SADC Agricultural Information Management System (AIMS) under the Support Towards the Operationalization of the SADC Regional Agricultural Policy (STOSAR II) Project**, *Food and Agriculture Organization of the United Nations (FAO) and Southern African Development Community (SADC)*, Antsirabe, Madagascar, July 21-30, 2026<br>
+
+  The workshop trained national technical officers on the operationalization of the SADC Agricultural Information Management System (AIMS), standardized agricultural data collection methodologies, and regional food security monitoring indicators.
 
 * **Global Climate Risk Analysis Course**, *Frankfurt School of Finance & Management*, Frankfurt am Main, Germany, June 15-19, 2026
 > The GCRA course was designed to help close the gap between increasingly sophisticated climate and disaster risk data and its effective use in policymaking, regulation, investment planning, and risk financing. ... By combining technical depth with policy relevance, the GCRA course aimed to help ensure that climate risk information is used more effectively to reduce vulnerability and strengthen resilience.
